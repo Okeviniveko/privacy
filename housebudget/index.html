@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>housebudget privacy policy</title>
+<style>
+@font-face{font-family:Geist;src:url(../fonts/Geist-Regular.ttf) format("truetype");font-weight:400;font-display:swap}
+@font-face{font-family:Geist;src:url(../fonts/Geist-Medium.ttf) format("truetype");font-weight:500;font-display:swap}
+@font-face{font-family:Geist;src:url(../fonts/Geist-SemiBold.ttf) format("truetype");font-weight:600;font-display:swap}
+@font-face{font-family:"Geist Mono";src:url(../fonts/GeistMono-Regular.ttf) format("truetype");font-weight:400;font-display:swap}
+/*
+VOICE: plain, calm, exact; a legal page that a normal person can read in five minutes.
+IDEA: the app's own menu: hairline rules, square marks, one orange accent.
+PICTURE: the house mark and a short "in short" block that answers the main question first.
+COLOUR and TYPE: the app's palette (white or charcoal, near-black or warm white ink, orange accent); Geist and Geist Mono.
+LAYOUT: one readable column, section links, numbered-free headings that state their point.
+*/
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#1c1d1d);--panel:light-dark(#f4f4f2,#2a2b2b);--line:light-dark(#dcdcd8,#3a3b3a);--ink:light-dark(#080808,#eceae5);--mute:light-dark(#5f5f5b,#a3a39e);--accent:light-dark(#d84400,#ff6a33)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Geist,system-ui,-apple-system,sans-serif;overflow-x:clip}
+.wrap{max-width:720px;margin:0 auto;padding:clamp(28px,6vw,72px) max(5vw,20px) 80px}
+.head{display:flex;align-items:center;gap:14px}
+.word{font-size:22px;letter-spacing:-.02em}.word b{font-weight:600}
+h1{font-size:clamp(32px,6vw,46px);line-height:1.08;font-weight:500;letter-spacing:-.02em;margin:34px 0 10px;text-wrap:balance}
+.meta{color:var(--mute);font-size:14px;margin:0}
+.short{margin:30px 0 8px;background:var(--panel);padding:22px 24px}
+.short h2{margin:0 0 12px;font-size:19px}
+.short ul{margin:0;padding:0;list-style:none;display:grid;gap:10px}
+.short li{display:grid;grid-template-columns:10px 1fr;gap:12px;align-items:baseline}
+.short li::before{content:"";width:7px;height:7px;background:var(--accent);transform:translateY(-2px)}
+.scroll{display:flex;flex-wrap:wrap;gap:6px 16px;margin:26px 0 6px;padding:12px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);font-size:14px}
+.scroll a{color:var(--ink);text-decoration:none;border-bottom:1px solid var(--line)}
+.scroll a:hover,.scroll a:focus-visible{border-color:var(--accent)}
+section{padding-top:30px}
+h2{font-size:22px;line-height:1.25;font-weight:500;margin:0 0 10px;letter-spacing:-.01em}
+p{margin:0 0 12px;max-width:66ch}
+ul.list{margin:0 0 12px;padding-left:20px}ul.list li{margin:4px 0}
+a{color:var(--accent)}a:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.mono{font-family:"Geist Mono",ui-monospace,monospace;font-size:.92em}
+table{width:100%;border-collapse:collapse;margin:6px 0 14px;font-size:15px}
+th,td{text-align:left;vertical-align:top;padding:10px 12px 10px 0;border-bottom:1px solid var(--line)}
+th{font-weight:500;color:var(--mute);font-size:14px}
+.fill{background:light-dark(#fff0e8,#3a2a22);padding:1px 6px}
+.foot{margin-top:40px;padding-top:18px;border-top:1px solid var(--line);color:var(--mute);font-size:14px}
+html{scroll-padding-top:24px}
+@media(max-width:600px){table{font-size:13.5px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:7.5em}.stack td::before{content:attr(data-l);float:inline-start;width:7em;margin-inline-start:-7.5em;color:var(--mute)}}
+</style>
+</head>
+<body>
+<main class="wrap">
+<div class="head">
+<svg width="34" height="36" viewBox="150 140 330 350" role="img" aria-label="housebudget"><path fill-rule="evenodd" fill="currentColor" d="M161 482H466V290L313.5 148L161 290Z M190 452H437V301L313.5 186L190 301Z"/><rect x="276" y="379" width="76" height="73" fill="var(--accent)"/></svg>
+<span class="word">house<b>budget</b></span>
+</div>
+
+<h1>Your budget stays yours</h1>
+<p class="meta">Privacy policy for the housebudget app for iPhone. Effective 30 November 2026.</p>
+
+<div class="short">
+<h2>In short</h2>
+<ul>
+<li><span>There is no account, no ads, no analytics and no tracking.</span></li>
+<li><span>Your budget is stored on your phone. We, the developer, never receive it.</span></li>
+<li><span>If you share the budget with someone, it goes through your own iCloud account, to the people you invite.</span></li>
+<li><span>If you add shares or funds, only the ticker symbols and currency codes are sent to look up prices.</span></li>
+<li><span>Photos and files you import are read on your phone and not sent anywhere.</span></li>
+</ul>
+</div>
+
+<nav class="scroll" aria-label="Sections">
+<a href="#stored">On your phone</a><a href="#sharing">Sharing</a><a href="#prices">Prices</a><a href="#imports">Photos and files</a><a href="#ai">AI</a><a href="#reminders">Reminders</a><a href="#feedback">Feedback</a><a href="#never">What we never do</a><a href="#choices">Your choices</a><a href="#rights">Your rights</a><a href="#contact">Contact</a>
+</nav>
+
+<section id="stored">
+<h2>What the app keeps on your phone</h2>
+<p>Everything you put in: incomes, bills, savings, debts and their terms, amounts per month, section names, notes, insurance details, holdings, the budget's name and the name you give yourself. The app also keeps its settings on the phone, such as the theme and which sections are open.</p>
+<p>Before an import, and before you start or join sharing, the app writes a backup of your budget to its own storage on the phone. Backups you choose to export go wherever you send them.</p>
+<p>Your phone's own iCloud or computer backup may include the app's data, according to your iPhone's settings. That backup is between you and Apple.</p>
+</section>
+
+<section id="sharing">
+<h2>Sharing with someone goes through your iCloud</h2>
+<p>Sharing is off until you invite someone. When you do, the budget is stored with Apple's CloudKit in your own iCloud account and shared only with the people who accept your invitation. If you join someone else's budget, it lives in their iCloud account and is shared with you.</p>
+<p>People in a shared budget see the whole budget, the name each person gave themselves, and whether the other person has the app open or when they last did. We, the developer, cannot see or read this data. Apple's privacy policy covers how iCloud stores it.</p>
+<p>You can stop sharing at any time from the menu. The budget stays on your own phone.</p>
+<p>Earlier test versions could share through a file in iCloud Drive. If you used that, the file stays in your iCloud Drive until you delete it.</p>
+</section>
+
+<section id="prices">
+<h2>Share prices and exchange rates</h2>
+<p>Only if you add shares or funds to a savings pot, the app looks up their prices. These requests contain nothing about you or your budget:</p>
+<table class="stack">
+<thead><tr><th>Sent to</th><th>What is sent</th><th>Why</th></tr></thead>
+<tbody>
+<tr><td>Yahoo Finance</td><td>The ticker symbol, for example <span class="mono">AAPL</span></td><td>The latest price</td></tr>
+<tr><td>Frankfurter (exchange rates from the European Central Bank)</td><td>Two currency codes, for example <span class="mono">USD</span> and <span class="mono">SEK</span></td><td>To show a foreign price in your currency</td></tr>
+</tbody>
+</table>
+<p>Like any website, these services see your device's internet address when the request is made. Their own privacy policies apply.</p>
+</section>
+
+<section id="imports">
+<h2>Photos, scans and files</h2>
+<p>The camera, your photos and your files are only used when you choose to scan or import something. The text is read on your phone with Apple's on-device text recognition and, on iPhones that support it, Apple Intelligence on the phone. The picture is not saved by the app and nothing is uploaded. Nothing is added to your budget until you have checked it and tapped Add.</p>
+</section>
+
+<section id="ai">
+<h2>The AI prompt you can copy</h2>
+<p>Under Import, the app can copy a ready-made prompt for you to paste into an AI service of your choice. The app itself sends nothing. The prompt holds your section names only if you leave "Include my sections" on, and nothing else from your budget. What you paste into another service, and what you share with it, is covered by that service's terms.</p>
+</section>
+
+<section id="reminders">
+<h2>Pay day reminders</h2>
+<p>If you turn on the pay day reminder, it is scheduled on your phone. There is no server involved, and a reminder never shows an amount on the lock screen.</p>
+</section>
+
+<section id="feedback">
+<h2>Feedback and crash reports</h2>
+<p>In the test version, feedback goes through Apple's TestFlight. If you send feedback, we receive what you write, any screenshot you attach, and your device model, iOS version and app version. If your iPhone is set to share crash reports with developers, we receive those through Apple too. Please do not put personal details in feedback or screenshots that you do not want us to see.</p>
+</section>
+
+<section id="never">
+<h2>What we never do</h2>
+<ul class="list">
+<li>Sell, rent or share your data. We do not have it.</li>
+<li>Show ads or use advertising identifiers.</li>
+<li>Use analytics, tracking or third-party SDKs.</li>
+<li>Ask you to log in to your bank.</li>
+</ul>
+</section>
+
+<section id="choices">
+<h2>Your choices, and deleting your data</h2>
+<ul class="list">
+<li>Edit or remove any line in the app.</li>
+<li>Stop sharing from the menu, under Sharing.</li>
+<li>Delete the app to remove its data from your phone.</li>
+<li>Remove shared data kept in iCloud from your iCloud storage settings on the iPhone.</li>
+<li>Delete backups you exported wherever you saved them.</li>
+</ul>
+</section>
+
+<section id="rights">
+<h2>Your rights</h2>
+<p>We do not keep your budget or any account about you, so in most cases there is nothing for us to hand over or delete. If you have sent us feedback and want it deleted, or have any question about your data, contact us below. If you live in the EU, you can also complain to your data protection authority; in Sweden that is Integritetsskyddsmyndigheten (IMY).</p>
+<p>The app is made for adults who manage a household budget and is not directed at children.</p>
+</section>
+
+<section id="changes">
+<h2>Changes to this policy</h2>
+<p>If the app starts handling data in a new way, this page is updated before that version is released, and the date at the top changes.</p>
+</section>
+
+<section id="contact">
+<h2>Contact</h2>
+<p>The app is made by KO. Questions about privacy: <a href="mailto:hackney.lingual1k@icloud.com">hackney.lingual1k@icloud.com</a></p>
+</section>
+
+<p class="foot">housebudget privacy policy, effective 30 November 2026.</p>
+</main>
+</body>
+</html>
